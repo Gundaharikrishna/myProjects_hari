@@ -1,0 +1,51 @@
+*{
+    margin:0;
+    box-sizing: border-box;
+}
+.result{
+    padding:20px;
+    border-radius: 10px;
+    width: 100%;
+    border: none;
+    box-shadow: 0 2px 5px rgba(0 0 0 0.5);
+}
+.container{
+    background-color: #f2f2f2;
+    padding:20px;
+    max-width: 400px;
+    margin: 0 auto;
+    border:solid 1px #ccc ;
+    box-shadow: 0 2px 5px rgba(0 0 0 0.5);
+    margin-top: 40px;
+}
+.button{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-gap: 10px;
+    margin-top: 20px;
+
+}
+button{
+    padding:10px;
+    font-size:24px ;
+    border:none;
+    box-shadow: 2px 2px 2px rgba(0 0 0 0.8);
+    border-radius: 50px;
+    cursor: pointer;
+    
+}
+.clear{
+    background-color: red;
+}
+.number{
+    background-color: rgb(14, 138, 247);
+}
+.operator{
+    background-color: green;
+}
+.decimal{
+    background-color: aqua;
+}
+.equals{
+    background: white;
+}
